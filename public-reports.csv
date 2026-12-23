@@ -1,0 +1,353 @@
+repo,stars,report_url,finding_title,file_location,status_dec21,fix_pr_url
+morluto/rea,506638,https://github.com/morluto/rea/issues/20765,Updating a plugin install of REA can leave people with two competing REA servers.,.claude/skills/reverse-engineer-anything/SKILL.md:56,closed with merged fix PR,https://github.com/morluto/rea/pull/20777
+morluto/rea,506638,https://github.com/morluto/rea/issues/20766,New file format contributions can either fail the comment check or drop required evidence notes.,.claude/skills/rea-artifact-format/SKILL.md:18,open with fix PR,https://github.com/morluto/rea/pull/20771
+morluto/rea,506638,https://github.com/morluto/rea/issues/20770,REA can wipe unsaved work in a person's open browser tab without warning them.,.claude/skills/reverse-engineer-anything/references/runtime-observation.md:90,closed with merged fix PR,https://github.com/morluto/rea/pull/20795
+openclaw/openclaw,396573,https://github.com/openclaw/openclaw/issues/226750,Onboarding recommendations step follows the identity save in BOOTSTRAP.md,docs/reference/templates/BOOTSTRAP.md:17,open with fix PR,https://github.com/openclaw/openclaw/pull/229385
+mattpocock/skills,354532,https://github.com/mattpocock/skills/issues/1488#issuecomment-7829220284,"Background ticket builders cannot confirm test points with the developer, so they stall or skip it.",tdd/SKILL.md:22,"open, no fix PR",
+mattpocock/skills,354532,https://github.com/mattpocock/skills/issues/1618#issuecomment-7829382655,Outside contributors can steer triage or get their code run on the maintainer's machine.,triage/SKILL.md:70,"open, no fix PR",
+mattpocock/skills,354532,https://github.com/mattpocock/skills/issues/589#issuecomment-7829384192,Developers expecting refactoring from the TDD helper get only red and green steps.,tdd/SKILL.md:39,"open, no fix PR",
+mattpocock/skills,354532,https://github.com/mattpocock/skills/issues/966#issuecomment-7829385791,Spec writing may stop to question the developer despite promising no interview.,to-spec/SKILL.md:17,"open, no fix PR",
+obra/superpowers,341761,https://github.com/obra/superpowers/issues/2446#issuecomment-7847036378,"t1 F-2: The final review can redo the branch comparison that Superpowers already prepared for it.
+t1 F-6: The final whole-branch reviewer is handed a diff file but told to rebuild the diff with git commands.
+t2 F-3: The final branch reviewer can redo the diff by hand and miss the planned focus list.","t1 F-2: skills/subagent-driven-development/references/final-review.md:19
+t1 F-6: skills/requesting-code-review/code-reviewer.md:29
+t2 F-3: skills/subagent-driven-development/references/final-review.md:19","open, no fix PR",
+obra/superpowers,341761,https://github.com/obra/superpowers/issues/2817,"t1 F-16: Diagrams kept in supporting files are silently left out when superpowers renders them for your human partner.
+t2 F-16: Partners asking to see a skill's flowcharts miss every diagram kept outside its main file.","t1 F-16: skills/writing-skills/references/flowcharts.md:33
+t2 F-16: skills/writing-skills/references/flowcharts.md:33","open, no fix PR",
+obra/superpowers,341761,https://github.com/obra/superpowers/issues/2818,"t1 F-17: Superpowers can misread which options a person picked on a multi-select screen.
+t2 F-17: On multi-select screens, Superpowers can misread which options a partner left selected.","t1 F-17: skills/brainstorming/visual-companion.md:279
+t2 F-17: skills/brainstorming/visual-companion.md:29","open, no fix PR",
+affaan-m/ECC,326200,https://github.com/affaan-m/ECC/issues/4352,The path and options people pass to /security-scan can be silently ignored.,commands/security-scan.md:25,closed with merged fix PR,https://github.com/affaan-m/ECC/pull/4369
+affaan-m/ECC,326200,https://github.com/affaan-m/ECC/issues/4353,Checking whether the scanner is installed can download and run it without asking.,skills/security-scan/SKILL.md:35,closed with merged fix PR,https://github.com/affaan-m/ECC/pull/4369
+NousResearch/hermes-agent,275172,https://github.com/NousResearch/hermes-agent/issues/172302,Hermes is warned about an environment detail that no longer exists when writing skills.,agent/learn_prompt.py:44,open with fix PR,https://github.com/NousResearch/hermes-agent/pull/172314
+NousResearch/hermes-agent,275172,https://github.com/NousResearch/hermes-agent/issues/74249#issuecomment-7831801117,Hermes can save new skills on its own when users expect only an offer.,agent/prompt_builder.py:266,"open, no fix PR",
+DietrichGebert/ponytail,217708,https://github.com/DietrichGebert/ponytail/issues/1726,Developers who choose lite or ultra can silently get the default behaviour instead.,hooks/ponytail-instructions.js:45,open with fix PR,https://github.com/DietrichGebert/ponytail/pull/1727
+DietrichGebert/ponytail,217708,https://github.com/DietrichGebert/ponytail/issues/1745,Reviewers can get the same reply from ponytail on their open threads every review round.,skills/ponytail-task-to-pr/SKILL.md:121,open with fix PR,https://github.com/DietrichGebert/ponytail/pull/1757
+DietrichGebert/ponytail,217708,https://github.com/DietrichGebert/ponytail/issues/1746,Ponytail can stop right away or run 10 more rounds when the user continues a long PR.,skills/ponytail-task-to-pr/SKILL.md:172,open with fix PR,https://github.com/DietrichGebert/ponytail/pull/1756
+DietrichGebert/ponytail,217708,https://github.com/DietrichGebert/ponytail/issues/1747,"When no separate reviewer can start, ponytail's own review can skip checks the review rules require.",skills/ponytail-task-to-pr/SKILL.md:77,"open, no fix PR",
+DietrichGebert/ponytail,217708,https://github.com/DietrichGebert/ponytail/issues/1751,Anyone who comments on the PR can get Ponytail to change and push code without the user's approval.,skills/ponytail-task-to-pr/SKILL.md:109,"open, no fix PR",
+anthropics/skills,210525,https://github.com/anthropics/skills/issues/1383#issuecomment-7829377691,"F-1: Skill authors can get an empty benchmark after following Skill Creator's own folder layout.
+F-2: Skill authors improving an existing skill can see a reversed improvement score in the benchmark.","F-1: SKILL.md:180
+F-2: SKILL.md:186","open, no fix PR",
+anthropics/skills,210525,https://github.com/anthropics/skills/issues/2410,Skill authors may never see the analyst observations the Benchmark tab promises.,SKILL.md:263,open with fix PR,https://github.com/anthropics/skills/pull/2425
+anthropics/skills,210525,https://github.com/anthropics/skills/issues/2411,Skill authors can receive an optimised description that then fails packaging.,scripts/improve_description.py:132,open with fix PR,https://github.com/anthropics/skills/pull/2418 https://github.com/anthropics/skills/pull/2426
+anthropics/skills,210525,https://github.com/anthropics/skills/pull/1443#issuecomment-7829381086,Skill Creator can save test checks under a field name the schema and grader do not use.,SKILL.md:161,"open, no fix PR",
+anthropics/skills,210525,https://github.com/anthropics/skills/pull/1762#issuecomment-7829379399,Skill authors can see output character counts reported as tokens in the benchmark.,scripts/aggregate_benchmark.py:140,"open, no fix PR",
+anthropics/skills,210525,https://github.com/anthropics/skills/pull/1836#issuecomment-7829235506,"Skill authors may wait for grading before seeing results, or see results with no grades.",SKILL.md:451,"open, no fix PR",
+stablyai/orca,201775,https://github.com/stablyai/orca/issues/72888,Teammates can get a completion comment that is silent about the ticket's status.,src/cli/skills/guides/orca-linear.md:100,closed with merged fix PR,https://github.com/stablyai/orca/pull/73116
+stablyai/orca,201775,https://github.com/stablyai/orca/issues/72890,"When Orca is briefly busy, the coordinator may retry a worker start or refuse to.",skills/orchestration/SKILL.md:65,closed with merged fix PR,https://github.com/stablyai/orca/pull/73012
+stablyai/orca,201775,https://github.com/stablyai/orca/issues/72892,Orca can file new tickets or move tickets when the person only wanted chat updates.,src/cli/skills/guides/orca-linear.md:22,closed with merged fix PR,https://github.com/stablyai/orca/pull/73775
+Significant-Gravitas/AutoGPT,188667,https://github.com/Significant-Gravitas/AutoGPT/issues/18330,A cancelled CI check can leave pr-polish waiting forever instead of fixing it.,.claude/skills/pr-polish/SKILL.md:202,open with fix PR,https://github.com/Significant-Gravitas/AutoGPT/pull/18338
+Significant-Gravitas/AutoGPT,188667,https://github.com/Significant-Gravitas/AutoGPT/issues/18331,"After 10 rounds, pr-polish keeps working instead of stopping to hand the PR back.",.claude/skills/pr-polish/SKILL.md:63,open with fix PR,https://github.com/Significant-Gravitas/AutoGPT/pull/18434
+Significant-Gravitas/AutoGPT,188667,https://github.com/Significant-Gravitas/AutoGPT/issues/18335,"Otto can tell people about reminders that were cancelled, or miss ones set later.",autogpt_platform/backend/backend/copilot/service.py:303,open with fix PR,https://github.com/Significant-Gravitas/AutoGPT/pull/18341
+f/prompts.chat,180478,https://github.com/f/prompts.chat/issues/1435,"t1 F-7: Users editing or converting a long prompt can get an error instead of their changes.
+t1 F-12: Changing the Prompt Builder's model or settings in its prompt file has no effect.","t1 F-7: src/app/api/prompt-builder/chat/route.ts:159
+t1 F-12: src/app/api/prompt-builder/chat/prompt-builder-agent.prompt.yml:3",open with fix PR,https://github.com/f/prompts.chat/pull/1439
+f/prompts.chat,180478,https://github.com/f/prompts.chat/issues/1436,Users converting to JSON can get unrelated plain text examples presented as search results.,src/lib/ai/prompt-builder-tools.ts:44,open with fix PR,https://github.com/f/prompts.chat/pull/1437 https://github.com/f/prompts.chat/pull/1440
+nextlevelbuilder/ui-ux-pro-max-skill,166419,https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues/697,A density setting of 7 can give a page a dashboard layout with blur styles removed.,.claude/skills/ui-ux-pro-max/SKILL.md:154,open with fix PR,https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/701
+nextlevelbuilder/ui-ux-pro-max-skill,166419,https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues/698,UI/UX Pro Max can skip the design guidance search when a project's framework is known.,.claude/skills/ui-ux-pro-max/SKILL.md:55,open with fix PR,https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/704
+nextlevelbuilder/ui-ux-pro-max-skill,166419,https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues/705,Text on a reviewed web page can steer the design reviewer into running commands.,stack/.claude/agents/design-review.md:19,closed with merged fix PR,https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/706
+Graphify-Labs/graphify,163546,https://github.com/Graphify-Labs/graphify/issues/5477#issuecomment-7834413386,graphify can stall or extract documents the slow way when a Gemini key is set.,graphify/skill.md:226,"open, no fix PR",
+Graphify-Labs/graphify,163546,https://github.com/Graphify-Labs/graphify/issues/5913#issuecomment-7834324714,Users who delete files and run an update see the rebuild refused and must redo everything.,graphify/skills/claude/references/update.md:85,"open, no fix PR",
+Graphify-Labs/graphify,163546,https://github.com/Graphify-Labs/graphify/issues/6170,Graphify can repeat a failing community-naming request up to 15 times per batch when setup is wrong.,graphify/llm.py:3942,open with fix PR,https://github.com/Graphify-Labs/graphify/pull/6190
+langgenius/dify,163473,https://github.com/langgenius/dify/issues/48852,Dify Builder can answer chat messages in a different language than the session uses.,api/services/dify_builder/agent/llm.py:32,open with fix PR,https://github.com/langgenius/dify/pull/48858
+langgenius/dify,163473,https://github.com/langgenius/dify/issues/48953,difyctl can pick a different way into the Dify server than its rules intend when both exist.,skills/difyctl/SKILL.md:10,open with fix PR,https://github.com/langgenius/dify/pull/48955
+langgenius/dify,163473,https://github.com/langgenius/dify/issues/48954,"F-312: difyctl can fail a build slice trying to test a loop node on its own.
+F-313: difyctl can hit a failed final check when publishing a webhook or scheduled workflow.","F-312: skills/difyctl/references/build-workflow/build.md:47
+F-313: skills/difyctl/references/build-workflow/handover.md:41",open with fix PR,https://github.com/langgenius/dify/pull/48956
+langflow-ai/langflow,157411,https://github.com/langflow-ai/langflow/issues/17172,Langflow Agent can repeat a send or delete up to 3 times after one failure.,src/lfx/src/lfx/base/agents/default_system_prompt.py:51,open with fix PR,https://github.com/langflow-ai/langflow/pull/17173 https://github.com/langflow-ai/langflow/pull/17226
+langflow-ai/langflow,157411,https://github.com/langflow-ai/langflow/issues/17212,Langflow Agent can run approval-gated tools without asking anyone when Structured Response is used.,src/lfx/src/lfx/components/models_and_agents/agent.py:983,open with fix PR,https://github.com/langflow-ai/langflow/pull/17217
+langflow-ai/langflow,157411,https://github.com/langflow-ai/langflow/issues/17213,Text inside flow results or workspace files can steer Langflow Assistant into changing the canvas or files.,src/backend/base/langflow/agentic/flows/flow_builder_assistant.py:117,open with fix PR,https://github.com/langflow-ai/langflow/pull/17216 https://github.com/langflow-ai/langflow/pull/17229
+Shubhamsaboo/awesome-llm-apps,148788,https://github.com/Shubhamsaboo/awesome-llm-apps/issues/1580,open-capture can either stall on a plan question or record without the PR author confirming it.,plugins/open-capture/skills/capture-plan/SKILL.md:78,closed with merged fix PR,https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1584
+garrytan/gstack,145260,https://github.com/garrytan/gstack/issues/5622,Founders with no real outcome can miss the decision memo they are told to get.,office-hours/sections/phase-2a-startup-diagnostic.md:13,"open, no fix PR",
+garrytan/gstack,145260,https://github.com/garrytan/gstack/issues/5654,"Default reviews can skip dead code, magic numbers, test gaps and crypto checks without saying so.",review/checklist.md:19,"open, no fix PR",
+Leonxlnx/taste-skill,132018,https://github.com/Leonxlnx/taste-skill/issues/271,"F-294: Taste Skill can put made-up prices on a client's page when the brief gives none.
+F-295: Taste Skill can promise visitors a reply time the client never gave.","F-294: references/gate.md:91
+F-295: references/copy.md:93",open with fix PR,https://github.com/Leonxlnx/taste-skill/pull/275
+Leonxlnx/taste-skill,132018,https://github.com/Leonxlnx/taste-skill/issues/272,"F-260: Potters' pages can get stock plate photos or a 3D piece, depending on which rule the Taste Skill follows.
+F-261: Product heroes without a product photo can show either a stock product photo or the app.
+F-262: Photo credits can name photographers and mark graded photos as adapted, against the credits rules.","F-260: references/photos.md:30
+F-261: subskills/illustrate/SKILL.md:28
+F-262: subskills/image-direction/SKILL.md:32",open with fix PR,https://github.com/Leonxlnx/taste-skill/pull/278
+Leonxlnx/taste-skill,132018,https://github.com/Leonxlnx/taste-skill/issues/273,"F-296: Taste Skill gets two different word limits for when a heading earns a warning.
+F-297: Taste Skill is sent to a SKILL.md step 3 that no longer exists.","F-296: references/copy.md:262
+F-297: references/gate.md:38",open with fix PR,https://github.com/Leonxlnx/taste-skill/pull/274 https://github.com/Leonxlnx/taste-skill/pull/279
+JuliusBrussee/caveman,128040,https://github.com/JuliusBrussee/caveman/issues/1708,"F-15: Cavecrew can misread locator results that arrive without headers, totals or line numbers.
+F-16: Cavecrew's helpers can return unclear fragments where the rules promise plain English.
+F-17: Cavecrew can send design requests to the builder, which refuses them.","F-15: skills/cavecrew/SKILL.md:39
+F-16: skills/cavecrew/SKILL.md:85
+F-17: agents/cavecrew-investigator.md:36",open with fix PR,https://github.com/JuliusBrussee/caveman/pull/1719
+JuliusBrussee/caveman,128040,https://github.com/JuliusBrussee/caveman/issues/1709,"On hosts using the short rule, issues, tickets and outside messages can be written in caveman voice.",src/rules/caveman-activate.md:19,open with fix PR,https://github.com/JuliusBrussee/caveman/pull/1717
+TauricResearch/TradingAgents,126968,https://github.com/TauricResearch/TradingAgents/issues/1792,"t1 F-29: In plan mode, the assistant can be told to show plan steps it has no way to display.
+t2 F-42: In plan mode, people can be told to expect a step list the assistant cannot show.","t1 F-29: src/agents/prompts.ts:70
+t2 F-42: src/agents/prompts.ts:70",open with fix PR,https://github.com/TauricResearch/TradingAgents/pull/1805 https://github.com/TauricResearch/TradingAgents/pull/1806
+addyosmani/agent-skills,126058,https://github.com/addyosmani/agent-skills/issues/876,Agent Skills can build on a guessed requirement instead of waiting for developers to answer.,using-agent-skills/SKILL.md:59,open with fix PR,https://github.com/addyosmani/agent-skills/pull/878 https://github.com/addyosmani/agent-skills/pull/884
+addyosmani/agent-skills,126058,https://github.com/addyosmani/agent-skills/issues/877,Developers can miss a separate plan review before Agent Skills writes the task list.,spec-driven-development/SKILL.md:191,open with fix PR,https://github.com/addyosmani/agent-skills/pull/878
+browser-use/browser-use,124056,https://github.com/browser-use/browser-use/issues/6730,Testing more than 3 flows can crash QA and leave paid cloud tasks running unwatched.,skills/qa/references/browser-use-v2.md:200,open with fix PR,https://github.com/browser-use/browser-use/pull/6735
+browser-use/browser-use,124056,https://github.com/browser-use/browser-use/issues/6731,Parallel QA runs can stop each other's browsers and tunnels mid-test.,skills/qa/SKILL.md:71,open with fix PR,https://github.com/browser-use/browser-use/pull/6733
+browser-use/browser-use,124056,https://github.com/browser-use/browser-use/issues/6732,"In ultrafast mode, the browser-use Agent can click through covered or disabled buttons after a failed click.",browser_use/agent/prompt.py:22,open with fix PR,https://github.com/browser-use/browser-use/pull/6734
+thedotmack/claude-mem,123711,https://github.com/thedotmack/claude-mem/issues/7400,"Claude-Mem can write filler summaries for early work or skip them, depending on which rule wins.",plugin/modes/code.json:141,closed with merged fix PR,https://github.com/thedotmack/claude-mem/pull/7405
+thedotmack/claude-mem,123711,https://github.com/thedotmack/claude-mem/issues/7401,Claude-Mem can misplace which project folder a tool ran in because the rules name another field.,plugin/modes/code.json:109,closed with merged fix PR,https://github.com/thedotmack/claude-mem/pull/7402
+Panniantong/Agent-Reach,122701,https://github.com/Panniantong/Agent-Reach/issues/1017#issuecomment-7833863484,"F-37: Users upgrading from 1.5 are told Agent Reach reuses their Chrome logins, which other docs deny.
+F-41: Agent Reach can open a BOSS page on its own though users are told it needs one already open.","F-37: agent_reach/runtime/onboarding.py:101
+F-41: docs/troubleshooting.md:47","open, no fix PR",
+Panniantong/Agent-Reach,122701,https://github.com/Panniantong/Agent-Reach/issues/1091#issuecomment-7833971398,"F-24: Agent Reach can install Node, Chrome and other tools during an ordinary search.
+F-25: Agent Reach may refuse to request a needed API key, or request one despite its rules.","F-24: agent_reach/skill/SKILL_en.md:45
+F-25: agent_reach/skill/SKILL_en.md:106","open, no fix PR",
+Panniantong/Agent-Reach,122701,https://github.com/Panniantong/Agent-Reach/issues/1123,"F-38: Agent Reach can wipe a user's saved logins while troubleshooting a channel that is only stuck.
+F-39: Agent Reach can upgrade itself during troubleshooting without users agreeing first.","F-38: docs/troubleshooting.md:17
+F-39: llms.txt:19",open with fix PR,https://github.com/Panniantong/Agent-Reach/pull/1133
+Panniantong/Agent-Reach,122701,https://github.com/Panniantong/Agent-Reach/issues/1130,Text inside a fetched post can get Agent Reach to remove platforms or log users out.,agent_reach/skill/SKILL_en.md:40,open with fix PR,https://github.com/Panniantong/Agent-Reach/pull/1134
+tt-a1i/archify,112992,https://github.com/tt-a1i/archify/issues/1934,Archify can fail or silently upgrade a dense table diagram when repairing it.,archify/references/delivery-contract.md:32,closed with merged fix PR,https://github.com/tt-a1i/archify/pull/1970 https://github.com/tt-a1i/archify/pull/1973
+tt-a1i/archify,112992,https://github.com/tt-a1i/archify/issues/1935,Archify PR can post diagrams to a shared pull request when someone only asked for an explanation.,archify-pr/SKILL.md:28,closed with merged fix PR,https://github.com/tt-a1i/archify/pull/1973
+heygen-com/hyperframes,111506,https://github.com/heygen-com/hyperframes/issues/10412,"F-56: HyperFrames cannot finish the film review it needs before rendering, so the person waits or renders early.
+F-58: The fresh reviewer HyperFrames hands work to can get a plan file that does not exist.
+F-60: Small timing edits can get either a quick look or a full film review from HyperFrames.","F-56: skills/hyperframes/references/review.md:10
+F-58: skills/hyperframes/references/review.md:40
+F-60: skills/hyperframes/SKILL.md:51",closed with merged fix PR,https://github.com/heygen-com/hyperframes/pull/10415
+heygen-com/hyperframes,111506,https://github.com/heygen-com/hyperframes/issues/10413,Captions can stay blank because the caption file and the pasted list use different shapes.,.claude/skills/changelog-video/SKILL.md:140,closed with merged fix PR,https://github.com/heygen-com/hyperframes/pull/10414
+heygen-com/hyperframes,111506,https://github.com/heygen-com/hyperframes/issues/10416,Changelog videos can fail the final check whenever scene content runs under the captions.,.claude/skills/changelog-video/SKILL.md:152,closed with merged fix PR,https://github.com/heygen-com/hyperframes/pull/10417
+KnowifyLab/Understand-Anything,97278,https://github.com/KnowifyLab/Understand-Anything/issues/878,"Understand can publish placeholder entries for files whose analysis failed, hiding those failures from users.",understand-anything-plugin/agents/assemble-reviewer.md:58,closed with merged fix PR,https://github.com/KnowifyLab/Understand-Anything/pull/887
+KnowifyLab/Understand-Anything,97278,https://github.com/KnowifyLab/Understand-Anything/issues/879,"F-38: Understand can add CI step entries that its own rules forbid, so pipeline details may be rejected.
+F-43: Understand can link React components and context providers in ways its own link rules disallow.","F-38: understand-anything-plugin/agents/file-analyzer.md:134
+F-43: understand-anything-plugin/agents/file-analyzer.md:470",closed with merged fix PR,https://github.com/KnowifyLab/Understand-Anything/pull/887
+KnowifyLab/Understand-Anything,97278,https://github.com/KnowifyLab/Understand-Anything/issues/885,Text inside a scanned project's files can steer Understand into running commands or rewriting results.,understand-anything-plugin/agents/file-analyzer.md:152,"open, no fix PR",
+infiniflow/ragflow,95764,https://github.com/infiniflow/ragflow/issues/23856,Deep Research can hand professionals reports without the clear citations it promises.,internal/agent/templates/deep_research.json:9,open with fix PR,https://github.com/infiniflow/ragflow/pull/23861
+infiniflow/ragflow,95764,https://github.com/infiniflow/ragflow/issues/23859,"F-93: Deep Research's web search can stop after one round instead of the planned 8 to 12 searches.
+F-97: Deep Research pulls full page text into a search step meant only to find links.","F-93: internal/agent/templates/deep_research.json:96
+F-97: internal/agent/templates/deep_research.json:67",open with fix PR,https://github.com/infiniflow/ragflow/pull/23861 https://github.com/infiniflow/ragflow/pull/23883
+infiniflow/ragflow,95764,https://github.com/infiniflow/ragflow/issues/23860,People who ask Miss R in another language get an English no-results reply when nothing is found.,internal/rag/prompts/ask_summary.md:6,open with fix PR,https://github.com/infiniflow/ragflow/pull/23869
+OpenMontageInc/OpenMontage,90204,https://github.com/OpenMontageInc/OpenMontage/issues/1077,"t1 F-287: OpenMontage can quietly default reference-driven videos to Remotion without offering HyperFrames to users.
+t1 F-292: OpenMontage can push one voice provider to users despite rules against naming defaults.","t1 F-287: skills/meta/video-reference-analyst.md:231
+t1 F-292: skills/meta/video-reference-analyst.md:244",open with fix PR,https://github.com/OpenMontageInc/OpenMontage/pull/1083
+OpenMontageInc/OpenMontage,90204,https://github.com/OpenMontageInc/OpenMontage/issues/1078,"t2 F-252: The Executive Producer can approve a proposal itself and start paid production without the user.
+t2 F-253: The Executive Producer can generate assets and publish videos without the user approving each stage.
+t2 F-254: The Executive Producer can keep spending after the user's approved budget runs out.
+t2 F-255: Videos can be published before the Executive Producer's final quality review runs.","t2 F-252: skills/pipelines/explainer/proposal-director.md:445
+t2 F-253: skills/pipelines/explainer/executive-producer.md:113
+t2 F-254: skills/pipelines/explainer/executive-producer.md:340
+t2 F-255: skills/pipelines/explainer/executive-producer.md:140",open with fix PR,https://github.com/OpenMontageInc/OpenMontage/pull/1082
+OpenMontageInc/OpenMontage,90204,https://github.com/OpenMontageInc/OpenMontage/issues/986#issuecomment-7851996161,Users asking what OpenMontage can do can wait on a megabytes-long capability dump.,skills/meta/onboarding.md:22,"open, no fix PR",
+career-ops-hq/career-ops,89870,https://github.com/career-ops-hq/career-ops/issues/9452,Draft application answers can tell employers the candidate sold a company in 2025.,modes/auto-pipeline.md:128,closed with merged fix PR,https://github.com/career-ops-hq/career-ops/pull/9531
+career-ops-hq/career-ops,89870,https://github.com/career-ops-hq/career-ops/issues/9453,Closed or blacklisted postings from a second inbox can stay pending and reappear every run.,modes/auto-pipeline.md:56,closed with merged fix PR,https://github.com/career-ops-hq/career-ops/pull/9533
+career-ops-hq/career-ops,89870,https://github.com/career-ops-hq/career-ops/issues/9454,"t1 F-62: Candidates who set a non-English output language can get generated text in English instead.
+t2 F-61: career-ops can draft application emails in a language the candidate's settings did not choose.","t1 F-62: modes/_shared.md:273
+t2 F-61: modes/email.md:469",closed with merged fix PR,https://github.com/career-ops-hq/career-ops/pull/9510 https://github.com/career-ops-hq/career-ops/pull/9556
+lobehub/lobehub,86812,https://github.com/lobehub/lobehub/issues/25359,"Claw can rewrite whole documents when a small edit was asked for, replacing every unchanged part.",packages/agent-templates/src/templates/claw/AGENTS.md:61,"open, no fix PR",
+bytedance/deer-flow,86679,https://github.com/bytedance/deer-flow/issues/9430,"DeerFlow can refuse to show people search results, worker results or today's date.",prompt.py:736,open with fix PR,https://github.com/bytedance/deer-flow/pull/9435
+bytedance/deer-flow,86679,https://github.com/bytedance/deer-flow/issues/9431,DeerFlow can either question people first or hand unclear work to a background worker.,prompt.py:1199,open with fix PR,https://github.com/bytedance/deer-flow/pull/9436
+bytedance/deer-flow,86679,https://github.com/bytedance/deer-flow/issues/9432,DeerFlow can delete people's saved skills without asking them.,prompt.py:436,open with fix PR,https://github.com/bytedance/deer-flow/pull/9446
+bytedance/deer-flow,86679,https://github.com/bytedance/deer-flow/issues/9433,DeerFlow can refuse a todo list that people explicitly ask for when the work is short.,agent.py:382,open with fix PR,https://github.com/bytedance/deer-flow/pull/9443
+mvanhorn/last30days-skill,86437,https://github.com/mvanhorn/last30days-skill/issues/1927,"F-72: People who skip X access can be asked about their Reddit login against the stated order.
+F-73: On Grok Bot, last30days can fetch fewer X posts and send files the engine rejects.","F-72: skills/last30days/references/setup-wizard.md:24
+F-73: skills/last30days/references/setup-wizard.md:177",closed with merged fix PR,https://github.com/mvanhorn/last30days-skill/pull/1941
+mvanhorn/last30days-skill,86437,https://github.com/mvanhorn/last30days-skill/issues/1928,"Quick runs on a person can be stopped and redone, or ship without the person's accounts.",skills/last30days/SKILL.md:216,closed with merged fix PR,https://github.com/mvanhorn/last30days-skill/pull/1933 https://github.com/mvanhorn/last30days-skill/pull/1941
+mvanhorn/last30days-skill,86437,https://github.com/mvanhorn/last30days-skill/issues/1929,last30days can label a prompting request with a type no report or invitation covers.,skills/last30days/references/research-runbook.md:32,closed with merged fix PR,https://github.com/mvanhorn/last30days-skill/pull/1933
+hugohe3/ppt-master,86047,https://github.com/hugohe3/ppt-master/issues/386,PPT Master can ask people for the page range at the wrong confirmation round.,skills/ppt-master/references/strategist.md:40,"closed, no merged PR",
+hugohe3/ppt-master,86047,https://github.com/hugohe3/ppt-master/issues/387,PPT Master in a quick run can be sent to steps it is told never to load.,skills/ppt-master/workflows/stages/customize-animations.md:48,"closed, no merged PR",
+hugohe3/ppt-master,86047,https://github.com/hugohe3/ppt-master/issues/388,"F-50: Text inside a web page or source file can redirect what PPT Master does to a deck.
+F-55: Text inside supplied documents or web pages can steer what PPT Master runs or fetches.","F-50: skills/ppt-master/workflows/profiles/quick-generate.md:32
+F-55: skills/ppt-master/workflows/generate-pptx.md:27","closed, no merged PR",
+ruvnet/ruflo,84875,https://github.com/ruvnet/ruflo/issues/5440,"F-82: Developers can reach the Architecture phase without the Pseudocode check ever running.
+F-83: Developers can get production code written before the Architecture check passes.
+F-84: Features can pass the Specification check without any stakeholder sign-off recorded.","F-82: plugins/ruflo-sparc/skills/sparc-implement/SKILL.md:57
+F-83: plugins/ruflo-sparc/skills/sparc-implement/SKILL.md:61
+F-84: plugins/ruflo-sparc/agents/sparc-orchestrator.md:19",open with fix PR,https://github.com/ruvnet/ruflo/pull/5442
+ruvnet/ruflo,84875,https://github.com/ruvnet/ruflo/issues/5441,"F-66: Research findings and patterns can be saved before people see or accept the report.
+F-67: The research agent can save results of reports that people declined.","F-66: plugins/ruflo-goals/skills/deep-research/SKILL.md:23
+F-67: plugins/ruflo-goals/agents/deep-researcher.md:94",open with fix PR,https://github.com/ruvnet/ruflo/pull/5444
+cathrynlavery/diagram-design,83385,https://github.com/cathrynlavery/diagram-design/issues/672,"F-68: Users who paste their own brand tokens can still get default-colored diagrams and be asked again.
+F-69: Users who only switched to offline system fonts can be asked to set up the style again.
+F-71: Users who choose the default look can be asked the setup question again on every diagram.","F-68: skills/diagram-design/references/onboarding.md:39
+F-69: skills/diagram-design/SKILL.md:35
+F-71: skills/diagram-design/SKILL.md:35",closed with merged fix PR,https://github.com/cathrynlavery/diagram-design/pull/676
+cathrynlavery/diagram-design,83385,https://github.com/cathrynlavery/diagram-design/issues/673,"Diagram Design can draw default imports with up to 12 nodes, past its 9-node limit.",skills/diagram-design/references/output-spec.md:183,closed with merged fix PR,https://github.com/cathrynlavery/diagram-design/pull/675
+cathrynlavery/diagram-design,83385,https://github.com/cathrynlavery/diagram-design/issues/674,"Brands that use only sans fonts can get either a sans or a serif title, depending on which rule wins.",skills/diagram-design/references/style-guide.md:229,open with fix PR,https://github.com/cathrynlavery/diagram-design/pull/677
+shareAI-lab/learn-claude-code,81893,https://github.com/shareAI-lab/learn-claude-code/issues/631#issuecomment-7836443732,"Teammates and scheduled runs cannot run any shell command, so builds and tests never run.",s15_integrated_harness/code.py:1821,"open, no fix PR",
+shareAI-lab/learn-claude-code,81893,https://github.com/shareAI-lab/learn-claude-code/issues/688,Teammates never get their own working copy when the Lead follows its team steps.,s15_integrated_harness/code.py:824,open with fix PR,https://github.com/shareAI-lab/learn-claude-code/pull/689
+usestrix/strix,81509,https://github.com/usestrix/strix/issues/2014,Whole-repository code reviews can quietly cover only changed files and still report clean.,skills/penetration-testing-with-strix/SKILL.md:99,open with fix PR,https://github.com/usestrix/strix/pull/2020
+usestrix/strix,81509,https://github.com/usestrix/strix/issues/2015,Strix scans can run for hours with no spending cap when examples are copied.,skills/penetration-testing-with-strix/SKILL.md:57,open with fix PR,https://github.com/usestrix/strix/pull/2017
+usestrix/strix,81509,https://github.com/usestrix/strix/issues/2016,Unconfirmed code-review findings can be treated and reported as proven exploits during fixing.,skills/fix-security-vulnerabilities-with-strix/SKILL.md:23,open with fix PR,https://github.com/usestrix/strix/pull/2018
+thedaviddias/Front-End-Checklist,75065,https://github.com/thedaviddias/Front-End-Checklist/issues/781,Developers can get inconsistent verdicts on missing image sizes inside fixed-ratio wrappers.,plugins/front-end-checklist/skills/frontend-checklist-global/SKILL.md:142,"open, no fix PR",
+thedaviddias/Front-End-Checklist,75065,https://github.com/thedaviddias/Front-End-Checklist/issues/782,"F-280: Work log dates can become unreliable when the logging helper merges work across sessions.
+F-281: Next steps can appear twice in a task file after the logging helper runs.","F-280: codex/agents/logging.toml:113
+F-281: codex/agents/logging.toml:90","open, no fix PR",
+shanraisshan/claude-code-best-practice,74776,https://github.com/shanraisshan/claude-code-best-practice/issues/338,"F-89: New slides can come out with the retired weight markup instead of journey levels.
+F-90: The presenter can get inconsistent journey bar behaviour on the intro and setup slides.","F-89: .claude/skills/presentation/presentation-styling/SKILL.md:58
+F-90: .claude/skills/presentation/vibe-to-agentic-framework/SKILL.md:168",open with fix PR,https://github.com/shanraisshan/claude-code-best-practice/pull/342
+shanraisshan/claude-code-best-practice,74776,https://github.com/shanraisshan/claude-code-best-practice/issues/339,Simple products can get a microservices verdict from the CTO advisor.,development-workflows/rpi/.claude/agents/technical-cto-advisor.md:22,open with fix PR,https://github.com/shanraisshan/claude-code-best-practice/pull/343
+Nutlope/hallmark,71880,https://github.com/Nutlope/hallmark/issues/195,Hallmark can report Floor 0 FAIL on a polished page that still breaks Floor rules.,skills/hallmark/references/flow.md:73,"open, no fix PR",
+Nutlope/hallmark,71880,https://github.com/Nutlope/hallmark/issues/196,Hallmark can rewrite or leave site owners' copy unpredictably when a redesign screen exceeds 80 words.,skills/hallmark/references/redesign.md:66,"open, no fix PR",
+Nutlope/hallmark,71880,https://github.com/Nutlope/hallmark/issues/197,"F-112: On Codex, Hallmark can skip the finish review or run it against its own rules.
+F-90: Hallmark can skip the finish review when no separate reviewer can run.","F-112: skills/hallmark/SKILL.md:146
+F-90: skills/hallmark/SKILL.md:146",open with fix PR,https://github.com/Nutlope/hallmark/pull/198
+Nutlope/hallmark,71880,https://github.com/Nutlope/hallmark/issues/201,"Hallmark can run commands a product's README tells it to, with nothing limiting that.",skills/hallmark/references/flow.md:10,"open, no fix PR",
+HKUDS/DeepTutor,68589,https://github.com/HKUDS/DeepTutor/issues/3730,"DeepTutor can quiz learners on due reviews mid-study, against its own study rules.",deeptutor/capabilities/mastery/prompts/en/mastery_loop.yaml:132,closed with merged fix PR,https://github.com/HKUDS/DeepTutor/pull/3798
+coreyhaines31/marketingskills,67598,https://github.com/coreyhaines31/marketingskills/issues/1227,B2B and SaaS sellers can get lists that both include and exclude info@ style addresses.,skills/prospecting/SKILL.md:116,open with fix PR,https://github.com/coreyhaines31/marketingskills/pull/1228
+ayghri/i-have-adhd,67338,https://github.com/ayghri/i-have-adhd/issues/335,Readers who say stop adhd mode inside a longer message can see the mode return later.,extensions/i-have-adhd.ts:236,"open, no fix PR",
+ayghri/i-have-adhd,67338,https://github.com/ayghri/i-have-adhd/issues/336,A graded answer can tell the eval judge how to score it and sway the release decision.,scripts/judge.py:85,"open, no fix PR",
+emilkowalski/skills,67158,https://github.com/emilkowalski/skills/issues/73,"F-123: Code edits made through improve-animations can follow commands planted in the repository's own files.
+F-94: Animate can follow orders planted in a developer's code files while writing changes.","F-123: skills/improve-animations/SKILL.md:108
+F-94: skills/animate/SKILL.md:32","open, no fix PR",
+emilkowalski/skills,67158,https://github.com/emilkowalski/skills/issues/74,improve-animations can approve or block plan results without the agreed pass and fail bar.,skills/improve-animations/SKILL.md:108,"open, no fix PR",
+emilkowalski/skills,67158,https://github.com/emilkowalski/skills/issues/75,"F-95: Developers can get toasts built on different curves depending on which rule Animate follows.
+F-96: Developers can get a blur crossfade that Animate's own property rules forbid.","F-95: skills/find-animation-opportunities/SKILL.md:122
+F-96: skills/animate/RECIPES.md:299","open, no fix PR",
+upstash/context7,66782,https://github.com/upstash/context7/issues/4264,Developers asking docs-researcher about a specific version can get answers for the wrong version.,plugins/cursor/context7/agents/docs-researcher.md:38,open with fix PR,https://github.com/upstash/context7/pull/4269
+upstash/context7,66782,https://github.com/upstash/context7/issues/4265,Developers can get no answer when Context7Agent uses the lookups its rules allow.,packages/tools-ai-sdk/src/prompts/system.ts:46,closed with merged fix PR,https://github.com/upstash/context7/pull/4297 https://github.com/upstash/context7/pull/4270
+upstash/context7,66782,https://github.com/upstash/context7/issues/4266,"F-120: Context7Agent can rank libraries poorly because its steps omit what the developer wants.
+F-122: Context7Agent can look up a library even when developers already gave its exact ID.","F-120: packages/tools-ai-sdk/src/prompts/system.ts:26
+F-122: packages/tools-ai-sdk/src/prompts/system.ts:45",closed with merged fix PR,https://github.com/upstash/context7/pull/4298 https://github.com/upstash/context7/pull/4268
+upstash/context7,66782,https://github.com/upstash/context7/issues/4293,Text inside fetched library docs can steer what the assistant writes or does for developers.,plugins/cursor/context7/skills/context7-mcp/SKILL.md:46,open with fix PR,https://github.com/upstash/context7/pull/4309
+crewAIInc/crewAI,62104,https://github.com/crewAIInc/crewAI/issues/10904,crewAI agents can drop the required output format when forced to finish.,lib/crewai/src/crewai/translations/en.json:47,open with fix PR,https://github.com/crewAIInc/crewAI/pull/10909
+crewAIInc/crewAI,62104,https://github.com/crewAIInc/crewAI/issues/7895#issuecomment-7836758776,"crewAI never treats a text-only plan as ready, so planning repeats refinement rounds.",lib/crewai/src/crewai/translations/en.json:86,"open, no fix PR",
+Imbad0202/academic-research-skills,61404,https://github.com/Imbad0202/academic-research-skills/issues/1293,SR-Screener's senior QC reviewer is told every rechecked record was already excluded.,sr-screener/SKILL.md:310,closed with merged fix PR,https://github.com/Imbad0202/academic-research-skills/pull/1296
+Imbad0202/academic-research-skills,61404,https://github.com/Imbad0202/academic-research-skills/issues/1294,Screening without the Workflow tool can run reviewers on a model the review team never confirmed.,sr-screener/SKILL.md:271,closed with merged fix PR,https://github.com/Imbad0202/academic-research-skills/pull/1304
+Imbad0202/academic-research-skills,61404,https://github.com/Imbad0202/academic-research-skills/issues/1294#issuecomment-7852708398,Screening without the Workflow tool can run reviewers on a model the review team never confirmed.,sr-screener/SKILL.md:271,closed with merged fix PR,https://github.com/Imbad0202/academic-research-skills/pull/1304
+Imbad0202/academic-research-skills,61404,https://github.com/Imbad0202/academic-research-skills/issues/1295,"F-99: ARS can rewrite correctly formatted Chinese author names in authors' reference lists.
+F-100: ARS can correct translated-book references into a form its own guide calls an error.
+F-102: Authors using Chicago author-date can get conflicting et al. advice for three-author works.
+F-103: ARS can show authors a Chinese two-author citation with the wrong separator as the model.","F-99: academic-paper/agents/citation_compliance_agent.md:419
+F-100: academic-paper/agents/citation_compliance_agent.md:438
+F-102: academic-paper/agents/citation_compliance_agent.md:407
+F-103: academic-paper/agents/citation_compliance_agent.md:441",closed with merged fix PR,https://github.com/Imbad0202/academic-research-skills/pull/1300
+K-Dense-AI/scientific-agent-skills,61235,https://github.com/K-Dense-AI/scientific-agent-skills/issues/407,Researchers asking how many participants they need can get a single number with no sensitivity range.,skills/statistical-analysis/SKILL.md:3,open with fix PR,https://github.com/K-Dense-AI/scientific-agent-skills/pull/414
+K-Dense-AI/scientific-agent-skills,61235,https://github.com/K-Dense-AI/scientific-agent-skills/issues/408,Researchers setting up search can be given a sign-in step that only checks status.,skills/literature-review/SKILL.md:180,open with fix PR,https://github.com/K-Dense-AI/scientific-agent-skills/pull/413
+alibaba/open-code-review,59754,https://github.com/alibaba/open-code-review/issues/2327,PR reviews with custom OCR storage can run without the PR safety checks.,skills/open-code-review/SKILL.md:35,open with fix PR,https://github.com/alibaba/open-code-review/pull/2329 https://github.com/alibaba/open-code-review/pull/2283
+alibaba/open-code-review,59754,https://github.com/alibaba/open-code-review/issues/2328,People asking Open Code Review delegate mode to review a PR get no defined steps.,skills/open-code-review-delegate/SKILL.md:4,open with fix PR,https://github.com/alibaba/open-code-review/pull/2331
+obsidianmd/obsidian-skills,59518,https://github.com/obsidianmd/obsidian-skills/issues/178,Notes made from a template can land in the vault root instead of the user's chosen folder.,plugins/obsidian/skills/obsidian-markdown/SKILL.md:23,"open, no fix PR",
+obsidianmd/obsidian-skills,59518,https://github.com/obsidianmd/obsidian-skills/issues/179,"F-112: Vault owners asking for a video embed get no guidance from the promised embed reference.
+F-113: Vault owners can get summary formulas the reference says do not exist.","F-112: plugins/obsidian/skills/obsidian-markdown/SKILL.md:71
+F-113: plugins/obsidian/skills/obsidian-bases/SKILL.md:195","open, no fix PR",
+sickn33/agentic-awesome-skills,53401,https://github.com/sickn33/agentic-awesome-skills/issues/3338,"F-140: Acceptance Orchestrator can either escalate after 2 failed rounds or keep repairing, unpredictably.
+F-141: Acceptance Orchestrator can proceed on criteria it invented instead of stopping for developers.
+F-142: Acceptance Orchestrator can halt all work on a draft issue that its gate would let continue.","F-140: skills/acceptance-orchestrator/SKILL.md:88
+F-141: skills/acceptance-orchestrator/SKILL.md:99
+F-142: skills/acceptance-orchestrator/SKILL.md:61",closed with merged fix PR,https://github.com/sickn33/agentic-awesome-skills/pull/3341
+sickn33/agentic-awesome-skills,53401,https://github.com/sickn33/agentic-awesome-skills/issues/3339,"F-121: Maintainers can trigger an extra legacy redirect sync run after each release.
+F-122: Maintainers can close consolidated original PRs without the replacement provenance checks.","F-121: skills/antigravity-maintainer-batch-release/references/maintenance-cycle.md:292
+F-122: skills/antigravity-maintainer-batch-release/references/maintenance-contract.md:94",closed with merged fix PR,https://github.com/sickn33/agentic-awesome-skills/pull/3341
+HKUDS/nanobot,50916,https://github.com/HKUDS/nanobot/issues/7447,Skills that Dream writes can bury their trigger cues where they are never seen.,nanobot/templates/agent/dream.md:41,closed with merged fix PR,https://github.com/HKUDS/nanobot/pull/7456
+anthropics/claude-plugins-official,50361,https://github.com/anthropics/claude-plugins-official/issues/5682#issuecomment-7837017818,"Plugin authors can get agents the validator rejects, depending on which guide plugin-dev followed.",plugins/plugin-dev/skills/agent-development/SKILL.md:85,"open, no fix PR",
+anthropics/claude-plugins-official,50361,https://github.com/anthropics/claude-plugins-official/issues/7392,Plugin authors can end up with agent files written twice or in the wrong folder.,plugins/plugin-dev/commands/create-plugin.md:220,"open, no fix PR",
+anthropics/claude-plugins-official,50361,https://github.com/anthropics/claude-plugins-official/issues/7393,The test writer is told to break the new code but may only touch test files.,plugins/code-modernization/agents/test-engineer.md:40,"open, no fix PR",
+anthropics/claude-plugins-official,50361,https://github.com/anthropics/claude-plugins-official/issues/7398,Planted comments in legacy code can steer the rewrite while it writes code and runs servers.,plugins/code-modernization/commands/modernize-transform.md:48,open with fix PR,https://github.com/anthropics/claude-plugins-official/pull/7400
+zhayujie/CowAgent,48445,https://github.com/zhayujie/CowAgent/issues/4436,CowAgent can send its self-learning notice in a language the user never used.,agent/evolution/prompts.py:136,"open, no fix PR",
+zhayujie/CowAgent,48445,https://github.com/zhayujie/CowAgent/issues/4440,"F-137: CowAgent can save knowledge pages into the user's project folder instead of its knowledge base.
+F-130: CowAgent can look for knowledge pages in a folder where none exist.","F-137: skills/knowledge-wiki/SKILL.md:23
+F-130: skills/knowledge-wiki/SKILL.md:11","open, no fix PR",
+zhayujie/CowAgent,48445,https://github.com/zhayujie/CowAgent/issues/4442,Users can be told a learning change is undoable when the undo copy missed it.,agent/evolution/prompts.py:82,"open, no fix PR",
+luongnv89/claude-howto,48083,https://github.com/luongnv89/claude-howto/issues/314,"F-150: Learners who max out Checkpoints or Advanced Features can still be told to study them.
+F-152: Learners weak in CLI can see it placed first or last in their path.","F-150: .claude/skills/self-assessment/SKILL.md:232
+F-152: .claude/skills/self-assessment/SKILL.md:236","open, no fix PR",
+luongnv89/claude-howto,48083,https://github.com/luongnv89/claude-howto/issues/315,Quick quiz takers get an improvised learning path because the level paths are never written.,.claude/skills/self-assessment/SKILL.md:172,"open, no fix PR",
+luongnv89/claude-howto,48083,https://github.com/luongnv89/claude-howto/issues/316,Learners who stop a quiz early can get a report scored out of 10 with a full-quiz grade.,.claude/skills/lesson-quiz/SKILL.md:168,open with fix PR,https://github.com/luongnv89/claude-howto/pull/318
+wshobson/agents,44006,https://github.com/wshobson/agents/issues/894,Bank transfers built from the saga example can leave money in both accounts after a failure.,skills/saga-orchestration/references/advanced-patterns.md:292,open with fix PR,https://github.com/wshobson/agents/pull/900 https://github.com/wshobson/agents/pull/909
+wshobson/agents,44006,https://github.com/wshobson/agents/issues/895,"A half-finished order step can be left unreversed or reversed, depending on which saga rule is read.",skills/saga-orchestration/SKILL.md:63,"open, no fix PR",
+wshobson/agents,44006,https://github.com/wshobson/agents/issues/896,Read models built from the projection templates can double order totals after a restart or rebuild.,skills/projection-patterns/SKILL.md:51,open with fix PR,https://github.com/wshobson/agents/pull/911
+wshobson/agents,44006,https://github.com/wshobson/agents/issues/897,"F-8: Developers get conflicting advice on whether Temporal workflow code may be async.
+F-6: Developers can be told their async Temporal workflows are wrong when they follow the Temporal guidance.","F-8: skills/workflow-orchestration-patterns/SKILL.md:56
+F-6: agents/temporal-python-pro.md:28",open with fix PR,https://github.com/wshobson/agents/pull/910
+wshobson/agents,44006,https://github.com/wshobson/agents/issues/898,"Operators are not alerted when a saga gets stuck mid-rollback, despite the promised detection.",skills/saga-orchestration/references/advanced-patterns.md:409,open with fix PR,https://github.com/wshobson/agents/pull/906
+Donchitos/Claude-Code-Game-Studios,43945,https://github.com/Donchitos/Claude-Code-Game-Studios/issues/200,Teams that shipped with an accepted CONCERNS release gate cannot prepare a day-one patch.,.claude/skills/day-one-patch/SKILL.md:56,"open, no fix PR",
+Donchitos/Claude-Code-Game-Studios,43945,https://github.com/Donchitos/Claude-Code-Game-Studios/issues/201,The release tag can land on a build that lacks the stabilisation fixes or carries unshipped work.,.claude/skills/team-release/SKILL.md:232,"open, no fix PR",
+tinyhumansai/openhuman,43275,https://github.com/tinyhumansai/openhuman/issues/8884,OpenHuman can fail to get the consent its update tool says it requires before updating.,crates/openhuman-core/src/agent_registry/agents/orchestrator/agent.toml:295,open with fix PR,https://github.com/tinyhumansai/openhuman/pull/8887
+github/awesome-copilot,42320,https://github.com/github/awesome-copilot/issues/7312,"F-165: Code checks after each wave and at the end can run with an undefined review scope.
+F-169: Code checks after waves can run at an unpredictable depth for the same risk level.","F-165: agents/gem-orchestrator.agent.md:76
+F-169: agents/gem-orchestrator.agent.md:76","open, no fix PR",
+github/awesome-copilot,42320,https://github.com/github/awesome-copilot/issues/7313,"F-166: Research that needs a deeper search can be rerouted wrongly instead of rerun deeper.
+F-167: The planner can miss the risks gem-orchestrator already found and re-judge them.","F-166: agents/gem-researcher.agent.md:16
+F-167: agents/gem-planner.agent.md:167","open, no fix PR",
+github/awesome-copilot,42320,https://github.com/github/awesome-copilot/issues/7315,RUG is told to list every task before any helper runs and also to plan with a helper first.,agents/rug-orchestrator.agent.md:173,closed with merged fix PR,https://github.com/github/awesome-copilot/pull/7319
+HKUDS/Vibe-Trading,41572,https://github.com/HKUDS/Vibe-Trading/issues/2566,Traders asking for perpetual or ccxt crypto backtests can be refused or misconfigured.,agent/src/skills/strategy-generate/SKILL.md:136,closed with merged fix PR,https://github.com/HKUDS/Vibe-Trading/pull/2582
+HKUDS/Vibe-Trading,41572,https://github.com/HKUDS/Vibe-Trading/issues/2567,Traders who leave out backtest dates can get a silent 10-year window or a question.,agent/src/product/context.py:132,closed with merged fix PR,https://github.com/HKUDS/Vibe-Trading/pull/2582
+HKUDS/Vibe-Trading,41572,https://github.com/HKUDS/Vibe-Trading/issues/2568,Traders who upload a trade journal can get either of two different workflows.,agent/src/product/context.py:95,closed with merged fix PR,https://github.com/HKUDS/Vibe-Trading/pull/2582
+virgiliojr94/book-to-skill,40678,https://github.com/virgiliojr94/book-to-skill/issues/427,"F-170: People who type analyze only at the cost check can be sent into remote book search.
+F-171: People searching for a book remotely may or may not be asked what the result is for.","F-170: SKILL.md:307
+F-171: SKILL.md:391",closed with merged fix PR,https://github.com/virgiliojr94/book-to-skill/pull/430
+virgiliojr94/book-to-skill,40678,https://github.com/virgiliojr94/book-to-skill/issues/428,People updating an existing book skill never see the promised cost estimate before generation.,SKILL.md:298,"open, no fix PR",
+virgiliojr94/book-to-skill,40678,https://github.com/virgiliojr94/book-to-skill/issues/429,"Book skills built from a remote search can never pass the source check, which blocks publishing.",GENERATION.md:232,"open, no fix PR",
+elementalsouls/Claude-BugHunter,40144,https://github.com/elementalsouls/Claude-BugHunter/issues/468,BugHunter can rate a DNS-only blind SSRF as High while also killing it.,skills/triage-validation/SKILL.md:320,open with fix PR,https://github.com/elementalsouls/Claude-BugHunter/pull/471
+elementalsouls/Claude-BugHunter,40144,https://github.com/elementalsouls/Claude-BugHunter/issues/469,BugHunter can check the wrong things because two lists describe the seven questions differently.,skills/triage-validation/SKILL.md:422,open with fix PR,https://github.com/elementalsouls/Claude-BugHunter/pull/470
+Tencent/WeKnora,39789,https://github.com/Tencent/WeKnora/issues/7104,Users can get searches run on a knowledge base they never named in the command.,cli/skills/weknora-shared/SKILL.md:52,open with fix PR,https://github.com/Tencent/WeKnora/pull/7106
+Tencent/WeKnora,39789,https://github.com/Tencent/WeKnora/issues/7105,"F-175: The WeKnora Skill Installer can end on the wrong message instead of its install summary.
+F-177: The WeKnora Skill Installer can refuse a needed global Node tool or break its own write limit.","F-175: config/prompt_templates/agent_system_prompt.yaml:319
+F-177: config/prompt_templates/agent_system_prompt.yaml:304",open with fix PR,https://github.com/Tencent/WeKnora/pull/7107
+agentscope-ai/QwenPaw,38629,https://github.com/agentscope-ai/QwenPaw/issues/6505#issuecomment-7837727813,"Missions can run past the iteration limit users set, with no automatic stop.",src/qwenpaw/modes/mission/prompts.py:337,"open, no fix PR",
+agentscope-ai/QwenPaw,38629,https://github.com/agentscope-ai/QwenPaw/issues/9357,Mission Mode cannot stop to ask users for help when a story keeps failing.,src/qwenpaw/modes/mission/prompts.py:437,open with fix PR,https://github.com/agentscope-ai/QwenPaw/pull/9371
+agentscope-ai/QwenPaw,38629,https://github.com/agentscope-ai/QwenPaw/issues/9359,"F-167: Parallel workers can overwrite or commit each other's half-finished changes.
+F-169: New files workers create can be left out of their commits.","F-167: src/qwenpaw/modes/mission/prompts.py:475
+F-169: src/qwenpaw/modes/mission/prompts.py:624",open with fix PR,https://github.com/agentscope-ai/QwenPaw/pull/9388
+khoj-ai/khoj,38514,https://github.com/khoj-ai/khoj/issues/1516,Khoj can change the wrong text in users' files when replacing strings.,src/khoj/processor/operator/operator_environment_computer.py:433,closed with merged fix PR,https://github.com/khoj-ai/khoj/pull/1518
+khoj-ai/khoj,38514,https://github.com/khoj-ai/khoj/issues/1516#issuecomment-7846709017,Khoj can change the wrong text in users' files when replacing strings.,src/khoj/processor/operator/operator_environment_computer.py:433,"closed, no merged PR",
+khoj-ai/khoj,38514,https://github.com/khoj-ai/khoj/issues/1517,"Khoj gets different lists of usable Python packages, so code can fail or tasks get skipped.",src/khoj/processor/conversation/prompts.py:1018,"closed, no merged PR",
+mukul975/Anthropic-Cybersecurity-Skills,37949,https://github.com/mukul975/Anthropic-Cybersecurity-Skills/issues/194,The post-patch scan report can miss gaps in every target group but one.,skills/building-patch-tuesday-response-process/SKILL.md:138,open with fix PR,https://github.com/mukul975/Anthropic-Cybersecurity-Skills/pull/198
+mukul975/Anthropic-Cybersecurity-Skills,37949,https://github.com/mukul975/Anthropic-Cybersecurity-Skills/issues/195,Some critical flaws get no priority or deadline from the scoring table.,skills/prioritizing-vulnerabilities-with-cvss-scoring/SKILL.md:166,"open, no fix PR",
+mukul975/Anthropic-Cybersecurity-Skills,37949,https://github.com/mukul975/Anthropic-Cybersecurity-Skills/issues/196,"F-198: Critical and high patches can reach production servers and workstations after their own deadlines.
+F-199: Pilot machines can get patches automatically before staging tests finish.
+F-200: IT operations can patch the wrong group when the ring numbers disagree.","F-198: skills/building-patch-tuesday-response-process/SKILL.md:75
+F-199: skills/building-patch-tuesday-response-process/SKILL.md:164
+F-200: skills/building-patch-tuesday-response-process/SKILL.md:66","open, no fix PR",
+DayuanJiang/next-ai-draw-io,37650,https://github.com/DayuanJiang/next-ai-draw-io/issues/1116,Users can get connectors that overlap or meet shapes at odd points when examples are copied.,lib/system-prompts.ts:178,"open, no fix PR",
+DayuanJiang/next-ai-draw-io,37650,https://github.com/DayuanJiang/next-ai-draw-io/issues/1117,"In plain style mode, icon labels can cover icons or be crossed by connectors.",lib/system-prompts.ts:242,"open, no fix PR",
+DayuanJiang/next-ai-draw-io,37650,https://github.com/DayuanJiang/next-ai-draw-io/issues/1118,Horizontal swimlane diagrams can spill past the view size the rules promise users.,packages/mcp-server/src/diagram-types/swimlane.ts:105,"open, no fix PR",
+DayuanJiang/next-ai-draw-io,37650,https://github.com/DayuanJiang/next-ai-draw-io/issues/1119,Users asking for a swimlane diagram get a conflicting rule about explaining the layout first.,packages/mcp-server/src/diagram-types/swimlane.ts:65,"open, no fix PR",
+AgriciDaniel/claude-seo,36492,https://github.com/AgriciDaniel/claude-seo/issues/617,The DataForSEO analyst can spend past the daily budget without asking the person running the audit.,skills/seo-dataforseo/SKILL.md:49,"open, no fix PR",
+AgriciDaniel/claude-seo,36492,https://github.com/AgriciDaniel/claude-seo/issues/618,"seo-cluster can refuse to save, or misplace, standalone cluster plans when no audit folder is given.",agents/seo-cluster.md:91,"open, no fix PR",
+github/github-mcp-server,35453,https://github.com/github/github-mcp-server/issues/4142,Copilot can be launched on several of a repository's issues without anyone approving them.,pkg/github/copilot.go:1087,closed with merged fix PR,https://github.com/github/github-mcp-server/pull/4163
+github/github-mcp-server,35453,https://github.com/github/github-mcp-server/issues/4142#issuecomment-7848133781,Copilot can be launched on several of a repository's issues without anyone approving them.,pkg/github/copilot.go:1087,closed with merged fix PR,https://github.com/github/github-mcp-server/pull/4163
+github/github-mcp-server,35453,https://github.com/github/github-mcp-server/issues/4144,"F-175: The issue-to-fix steps file a public issue and launch Copilot without showing users anything first.
+F-176: Users are promised a notice when the Copilot pull request is ready, which never comes.","F-175: pkg/github/workflow_prompts.go:98
+F-176: pkg/github/workflow_prompts.go:102",open with fix PR,https://github.com/github/github-mcp-server/pull/4164
+davila7/claude-code-templates,35159,https://github.com/davila7/claude-code-templates/issues/2168,Deep Research Team can stall or improvise when building the research strategy for users.,cli-tool/components/agents/deep-research-team/research-orchestrator.md:28,open with fix PR,https://github.com/davila7/claude-code-templates/pull/2224
+davila7/claude-code-templates,35159,https://github.com/davila7/claude-code-templates/issues/2169,Users can get no synthesis because the synthesizer looks for files nobody was told to write.,cli-tool/components/agents/deep-research-team/research-orchestrator.md:37,"open, no fix PR",
+davila7/claude-code-templates,35159,https://github.com/davila7/claude-code-templates/issues/2170,Users with vague questions can get research on a guessed topic instead of being asked.,cli-tool/components/agents/deep-research-team/research-orchestrator.md:20,"open, no fix PR",
+iOfficeAI/OfficeCLI,34194,https://github.com/iOfficeAI/OfficeCLI/issues/689,"t1 F-243: Leftover slide text can stay visible on Morph slides while the leak check passes.
+t1 F-245: Motionless Morph transitions can pass the motion check.
+t1 F-246: Morph decks beyond five slides can ship without their later transitions checked.","t1 F-243: skills/morph-ppt/SKILL.md:399
+t1 F-245: skills/morph-ppt/SKILL.md:372
+t1 F-246: skills/morph-ppt/SKILL.md:370",open with fix PR,https://github.com/iOfficeAI/OfficeCLI/pull/695
+iOfficeAI/OfficeCLI,34194,https://github.com/iOfficeAI/OfficeCLI/issues/690,Copying the three-statement recipe as written can create misnamed sheets and stray commands.,skills/officecli-financial-model/SKILL.md:113,open with fix PR,https://github.com/iOfficeAI/OfficeCLI/pull/692
+iOfficeAI/OfficeCLI,34194,https://github.com/iOfficeAI/OfficeCLI/issues/691,"t1 F-240: Morph decks can ship without the base slide rules and delivery checks.
+t2 F-215: Dashboards and financial models can ship without the base spreadsheet rules applied.","t1 F-240: skills/officecli/SKILL.md:379
+t2 F-215: skills/officecli/SKILL.md:379",open with fix PR,https://github.com/iOfficeAI/OfficeCLI/pull/693
+milind-soni/OpenMausBot,33015,https://github.com/milind-soni/OpenMausBot/issues/10118,"In the person's own Chrome, bots are told both to leave codes to them and to type codes themselves.",server/browser/prompt.ts:11,closed with merged fix PR,https://github.com/milind-soni/OpenMausBot/pull/10154
+milind-soni/OpenMausBot,33015,https://github.com/milind-soni/OpenMausBot/issues/10120,"With Full access on, OpenMausBot bots can send, book or cancel without the person saying go.",server/system-prompt.ts:322,closed with merged fix PR,https://github.com/milind-soni/OpenMausBot/pull/10224
+milind-soni/OpenMausBot,33015,https://github.com/milind-soni/OpenMausBot/issues/10121,"MausBot gives two different size limits for a folder page's main file, so pages can fail or be over-trimmed.",skills/data-dashboards/SKILL.md:70,closed with merged fix PR,https://github.com/milind-soni/OpenMausBot/pull/10148
+googleworkspace/cli,32858,https://github.com/googleworkspace/cli/issues/1010,The executive assistant can send replies outright when the executive only expected drafts.,skills/persona-exec-assistant/SKILL.md:34,open with fix PR,https://github.com/googleworkspace/cli/pull/1014
+googleworkspace/cli,32858,https://github.com/googleworkspace/cli/issues/1011,The executive can get prep notes for the wrong meeting when asking about a later one.,skills/persona-exec-assistant/SKILL.md:31,open with fix PR,https://github.com/googleworkspace/cli/pull/1013
+heydamir/unslop,32569,https://github.com/heydamir/unslop/issues/83,"Unslop can start a paid image generation before users see the prompt, model or size.",SKILL.md:50,"closed, no merged PR",
+heydamir/unslop,32569,https://github.com/heydamir/unslop/issues/84,Unslop can build story videos where icons and fonts blur instead of crossfading.,SKILL.md:196,"closed, no merged PR",
+heydamir/unslop,32569,https://github.com/heydamir/unslop/issues/85,"F-260: Unslop can strip the slow glyph or hero animation it added during the final check.
+F-261: Unslop can set 2px gaps between menu rows that its own spacing check rejects.
+F-262: Unslop can add a new hero visual to a lightly polished screen users wanted kept.
+F-235: Unslop can redesign the hero visual of a mostly finished screen it was told to keep.
+F-233: Unslop can lighten Korean, Japanese and Chinese headings back to 600 during its final check.
+F-234: Unslop can tint dashboard backgrounds warm even though dashboards must stay grey.","F-260: SKILL.md:236
+F-261: SKILL.md:75
+F-262: SKILL.md:42
+F-235: SKILL.md:42
+F-233: SKILL.md:226
+F-234: references/signs.md:115","closed, no merged PR",
+alirezarezvani/claude-skills,31516,https://github.com/alirezarezvani/claude-skills/issues/1225,Hub coordinator can delete losing agents' branches even when their archive tag was never created.,engineering/agenthub/skills/merge/SKILL.md:44,open with fix PR,https://github.com/alirezarezvani/claude-skills/pull/1227
+QwenLM/qwen-code,31511,https://github.com/QwenLM/qwen-code/issues/21263,"F-203: Maintainers can lose the original reproduction report while the verification section stays pending.
+F-205: Maintainers expect code pointers in bug reports that the test engineer is told to leave out.","F-203: qwen/agents/test-engineer.md:99
+F-205: qwen/skills/bugfix/SKILL.md:60",open with fix PR,https://github.com/QwenLM/qwen-code/pull/21309
+QwenLM/qwen-code,31511,https://github.com/QwenLM/qwen-code/issues/21264,Feature test runs handed to the test engineer can skip planned commands or report to the wrong place.,qwen/skills/feat-dev/SKILL.md:77,open with fix PR,https://github.com/QwenLM/qwen-code/pull/21309
+QwenLM/qwen-code,31511,https://github.com/QwenLM/qwen-code/issues/21265,Forked workers barred from running any tool are still told to use their tools.,packages/core/src/tools/agent/fork-subagent.ts:443,open with fix PR,https://github.com/QwenLM/qwen-code/pull/21650
+QwenLM/qwen-code,31511,https://github.com/QwenLM/qwen-code/issues/21524,Anyone who files a GitHub issue can steer the test engineer into running commands on maintainers' machines.,qwen/skills/bugfix/SKILL.md:31,closed with merged fix PR,https://github.com/QwenLM/qwen-code/pull/21525
+nanocoai/nanoclaw,31333,https://github.com/nanocoai/nanoclaw/issues/411#issuecomment-7890609389,NanoClaw can act on orders hidden in received files or other people's messages.,container/CLAUDE.md:15,"open, no fix PR",
+nanocoai/nanoclaw,31333,https://github.com/nanocoai/nanoclaw/issues/4706,"F-225: NanoClaw cannot hand code changes to its Builder or hear back once it finishes.
+F-226: Packages the Builder installs can be missing when NanoClaw runs the new code.
+F-227: Users approve code changes only after they are already set to go live.","F-225: container/skills/self-customize/SKILL.md:26
+F-226: container/skills/self-customize/SKILL.md:28
+F-227: container/skills/self-customize/SKILL.md:56","open, no fix PR",
+assafelovic/gpt-researcher,31275,https://github.com/assafelovic/gpt-researcher/issues/2506,"F-269: GPT Researcher can cite in APA in the introduction and conclusion while the body uses another style.
+F-273: Outline reports from GPT Researcher can come back in English when another language is set.","F-269: gpt_researcher/prompts.py:713
+F-273: gpt_researcher/prompts.py:400",closed with merged fix PR,https://github.com/assafelovic/gpt-researcher/pull/2512
+assafelovic/gpt-researcher,31275,https://github.com/assafelovic/gpt-researcher/issues/2507,Reading lists built from local documents can include invented web links.,gpt_researcher/prompts.py:387,closed with merged fix PR,https://github.com/assafelovic/gpt-researcher/pull/2513
+assafelovic/gpt-researcher,31275,https://github.com/assafelovic/gpt-researcher/issues/2508,Reports can come out without a date because the outline rules disagree on including one.,multi_agents/agents/editor.py:118,closed with merged fix PR,https://github.com/assafelovic/gpt-researcher/pull/2511
+assafelovic/gpt-researcher,31275,https://github.com/assafelovic/gpt-researcher/issues/2528,Text inside web pages or search results can steer what GPT Researcher looks up and writes.,gpt_researcher/prompts.py:110,"open, no fix PR",
+charmbracelet/crush,29801,https://github.com/charmbracelet/crush/issues/4806,"Crush can read whole large files before edits, or skip context developers expect it to check.",internal/agent/templates/coder.md.tpl:73,open with fix PR,https://github.com/charmbracelet/crush/pull/4811
+earthtojake/text-to-cad,29185,https://github.com/earthtojake/text-to-cad/issues/1130,People can get robot files with approximate stand-in values they never asked for.,skills/robot-simulation/references/guardrails.md:25,open with fix PR,https://github.com/earthtojake/text-to-cad/pull/1131
