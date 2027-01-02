@@ -8,7 +8,7 @@ The 100 repositories in the study had 9,847,065 GitHub stars together on Decembe
 
 We reported possible security weaknesses in 42 of the 100. In 13 repositories we filed 14 public security reports, marked `security` = `yes` in this file. In 29 other repositories we filed 36 private security reports, which appear here only as counts until maintainers have had time to fix them. Every security report says that no exploit was attempted.
 
-By January 2, 2027, maintainers had merged fixes in 34 of the 81 repositories where we reported publicly. That count is the number of repositories with at least one `merged` value in `fix_pr_state_jan02`. The same count gives 32 repositories over `fix_pr_state_dec27` and 25 over `fix_pr_state_dec21`. All three columns cover only the pull requests listed in `fix_pr_url`, so a fix pull request opened after December 21 is not counted.
+By January 2, 2027, maintainers had merged fixes in 39 of the 81 repositories where we reported publicly. That count is the number of repositories with at least one `merged` value in `fix_pr_state_jan02`, which covers every pull request in `fix_pr_url_jan02`: the ones listed on December 21 and the fix pull requests we found later. The December columns cover only the pull requests listed in `fix_pr_url` on December 21, and they give 32 repositories with a merged fix on December 27 and 25 on December 21. Counted the same way, the January 2 figure would be 34.
 
 `public-reports.csv` has one row per report:
 
@@ -25,10 +25,13 @@ By January 2, 2027, maintainers had merged fixes in 34 of the 81 repositories wh
 | `security` | `yes` for the 14 public security reports, `no` for the other 197 |
 | `status_dec27` | Status on December 27, 2026, with the same four values as `status_dec21`: closed with merged fix PR (62), open with fix PR (63), open, no fix PR (69), or closed, no merged PR (17) |
 | `fix_pr_state_dec27` | State of each pull request in `fix_pr_url` on December 27, 2026 (open, merged, or closed without merging), in the same order |
-| `status_jan02` | Status on January 2, 2027, with the same four values: closed with merged fix PR (65), open with fix PR (54), open, no fix PR (63), or closed, no merged PR (29) |
-| `fix_pr_state_jan02` | State of each pull request in `fix_pr_url` on January 2, 2027 (open, merged, or closed without merging), in the same order |
+| `status_jan02` | Status on January 2, 2027, with the same four values, computed from `fix_pr_url_jan02`: closed with merged fix PR (78), open with fix PR (81), open, no fix PR (36), or closed, no merged PR (16) |
+| `fix_pr_url_jan02` | Every pull request in `fix_pr_url`, plus fix pull requests found later: 57 pull requests, added 62 times across 56 rows, because one pull request can fix several reports (see below) |
+| `fix_pr_state_jan02` | State of each pull request in `fix_pr_url_jan02` on January 2, 2027 (open, merged, or closed without merging), in the same order |
 
-Pull request states in `fix_pr_state_dec27` were read at 22:09 UTC on December 27, 2026, and issue states for `status_dec27` at 23:56 UTC the same day. Pull request and issue states for the two January 2 columns were both read at 01:24 UTC on January 2, 2027. At each snapshot, a listed pull request that is closed without merging is recorded as `closed` in that date's PR-state column and does not count as a fix PR in that date's status column.
+Pull request states in `fix_pr_state_dec27` were read at 22:09 UTC on December 27, 2026, and issue states for `status_dec27` at 23:56 UTC the same day. Pull request and issue states for the January 2 columns were both read at 01:24 UTC on January 2, 2027. At each snapshot, a pull request that is closed without merging is recorded as `closed` in that date's PR-state column and does not count as a fix PR in that date's status column.
+
+A pull request was added to `fix_pr_url_jan02` when GitHub links it to the report, it is in the same repository, it was opened on or after December 17, 2026, it is not an automated release pull request, and it either uses a closing keyword for the report's issue or is one of 11 report and pull request pairs that an additional review found to fix the reported problem. Those pairs are langflow-ai/langflow #17212 and #17262, zhayujie/CowAgent #4440 and #4684, alirezarezvani/claude-skills #1225 and #1242, mvanhorn/last30days-skill #1928 and #1934, garrytan/gstack #5622 and #5968, tt-a1i/archify #1934 and #2048, obra/superpowers #2817 and #2828, garrytan/gstack #5654 with #5878 and #5990, coreyhaines31/marketingskills #1227 and #1310, and emilkowalski/skills #74 and #78. We opened two of the added pull requests ourselves, virgiliojr94/book-to-skill #446 and ayghri/i-have-adhd #342; a maintainer merged the first.
 
 ## Method
 
